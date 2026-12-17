@@ -13,7 +13,7 @@ Last modified: 2026-11-05
 from __future__ import annotations
 
 from collections.abc import Callable, Iterable, Sequence
-from typing import Any, Generic, TypeVar
+from typing import Generic, TypeVar
 
 from radioskysims_sources.domain.signal_source import SignalSource
 from radioskysims_simulation.application.ports.processing import (
